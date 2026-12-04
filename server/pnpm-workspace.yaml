@@ -1,0 +1,2 @@
+overrides:
+  body-parser>raw-body: 4.0.0
